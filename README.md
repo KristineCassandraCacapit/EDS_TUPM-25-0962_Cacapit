@@ -45,5 +45,5 @@ It performs:
 ---
 
 ## Run Instructions
-install required libraries using "pip install -r requirements.txt"
-run program using python "main.py"
+- install required libraries using "pip install -r requirements.txt"
+- run program using python "main.py"
